@@ -1,16 +1,81 @@
-# React + Vite
+# 🔢 Sum of Digits Calculator (React.js)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📖 About The Project
 
-## React Compiler
+This is a simple web application built using **React.js** that calculates the sum of individual digits of any non-negative integer provided by the user. 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+It serves as a practical implementation of basic mathematical logic combined with React state management and event handling.
 
-## Expanding the ESLint configuration
+### 🌟 Features
+* **Dynamic Input:** Accepts numeric input from the user.
+* **Instant Calculation:** Computes the sum upon button click (or real-time).
+* **Input Validation:** Prevents entering non-numeric characters or negative numbers.
+* **Responsive Design:** Works clearly on mobile and desktop.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚙️ How It Works
+
+The application takes a number, loops through its digits, and adds them together.
+**Example:**
+* **Input:** `12345`
+* **Logic:** `1 + 2 + 3 + 4 + 5`
+* **Output:** `15`
+
+## 📸 Screenshots
+
+
+
+## 🛠️ Tech Stack
+
+* **Frontend Library:** [React.js]
+* **Styling:** CSS / CSS Modules
+* **Version Control:** Git & GitHub
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally on your machine.
+
+### Prerequisites
+Make sure you have **Node.js** installed.
+* npm
+    ```sh
+    npm install npm@latest -g
+    ```
+
+### Installation
+
+1.  **Clone the repo**
+    ```sh
+    git clone [https://github.com/](https://github.com/)[Your-Username]/[Repo-Name].git
+    ```
+2.  **Navigate to the project directory**
+    ```sh
+    cd [Repo-Name]
+    ```
+3.  **Install dependencies**
+    ```sh
+    npm install
+    ```
+4.  **Start the application**
+    ```sh
+    npm start
+    ```
+
+The app will launch in your browser at `http://localhost:3000`.
+
+## 🧩 Code Logic Snippet
+
+Here is the core logic used to calculate the sum:
+
+```javascript
+  const calculateSum = (num) => {
+    let sum = 0;
+    let n = parseInt(num);
+    
+    while (n > 0) {
+      sum += n % 10;
+      n = Math.floor(n / 10);
+    }
+    return sum;
+  };
